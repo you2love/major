@@ -3,7 +3,6 @@ major_sku.csv
 majors.json
 
 # Generated files
-index.html
 
 # Build scripts
 generate_html.js
